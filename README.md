@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/omadityajha01/LeetCode/tree/master/0322-coin-change) |
 | [0684-redundant-connection](https://github.com/omadityajha01/LeetCode/tree/master/0684-redundant-connection) |
 ## Union-Find
 |  |
@@ -17,4 +18,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0684-redundant-connection](https://github.com/omadityajha01/LeetCode/tree/master/0684-redundant-connection) |
+## Array
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/omadityajha01/LeetCode/tree/master/0322-coin-change) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/omadityajha01/LeetCode/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/omadityajha01/LeetCode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/omadityajha01/LeetCode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
