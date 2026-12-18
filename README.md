@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0091-decode-ways](https://github.com/omadityajha01/LeetCode/tree/master/0091-decode-ways) |
 | [0322-coin-change](https://github.com/omadityajha01/LeetCode/tree/master/0322-coin-change) |
+| [0647-palindromic-substrings](https://github.com/omadityajha01/LeetCode/tree/master/0647-palindromic-substrings) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -39,4 +40,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0091-decode-ways](https://github.com/omadityajha01/LeetCode/tree/master/0091-decode-ways) |
+| [0647-palindromic-substrings](https://github.com/omadityajha01/LeetCode/tree/master/0647-palindromic-substrings) |
+## Two Pointers
+|  |
+| ------- |
+| [0647-palindromic-substrings](https://github.com/omadityajha01/LeetCode/tree/master/0647-palindromic-substrings) |
 <!---LeetCode Topics End-->
