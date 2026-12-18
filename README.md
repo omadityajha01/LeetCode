@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0091-decode-ways](https://github.com/omadityajha01/LeetCode/tree/master/0091-decode-ways) |
 | [0322-coin-change](https://github.com/omadityajha01/LeetCode/tree/master/0322-coin-change) |
 ## Knapsack Problem
 |  |
@@ -34,4 +35,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/omadityajha01/LeetCode/tree/master/0322-coin-change) |
+## String
+|  |
+| ------- |
+| [0091-decode-ways](https://github.com/omadityajha01/LeetCode/tree/master/0091-decode-ways) |
 <!---LeetCode Topics End-->
