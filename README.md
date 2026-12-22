@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/omadityajha01/LeetCode/tree/master/0091-decode-ways) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/omadityajha01/LeetCode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/omadityajha01/LeetCode/tree/master/0322-coin-change) |
+| [0338-counting-bits](https://github.com/omadityajha01/LeetCode/tree/master/0338-counting-bits) |
 | [0494-target-sum](https://github.com/omadityajha01/LeetCode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/omadityajha01/LeetCode/tree/master/0518-coin-change-ii) |
 | [0647-palindromic-substrings](https://github.com/omadityajha01/LeetCode/tree/master/0647-palindromic-substrings) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/omadityajha01/LeetCode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/omadityajha01/LeetCode/tree/master/0191-number-of-1-bits) |
+| [0338-counting-bits](https://github.com/omadityajha01/LeetCode/tree/master/0338-counting-bits) |
 ## Divide and Conquer
 |  |
 | ------- |
