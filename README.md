@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0136-single-number](https://github.com/omadityajha01/LeetCode/tree/master/0136-single-number) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/omadityajha01/LeetCode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/omadityajha01/LeetCode/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/omadityajha01/LeetCode/tree/master/0494-target-sum) |
@@ -62,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/omadityajha01/LeetCode/tree/master/0494-target-sum) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/omadityajha01/LeetCode/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
