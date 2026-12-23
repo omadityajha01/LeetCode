@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/omadityajha01/LeetCode/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/omadityajha01/LeetCode/tree/master/0268-missing-number) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/omadityajha01/LeetCode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/omadityajha01/LeetCode/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/omadityajha01/LeetCode/tree/master/0494-target-sum) |
@@ -70,10 +71,27 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/omadityajha01/LeetCode/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/omadityajha01/LeetCode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/omadityajha01/LeetCode/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/omadityajha01/LeetCode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/omadityajha01/LeetCode/tree/master/0338-counting-bits) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0190-reverse-bits](https://github.com/omadityajha01/LeetCode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/omadityajha01/LeetCode/tree/master/0191-number-of-1-bits) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/omadityajha01/LeetCode/tree/master/0268-missing-number) |
+## Math
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/omadityajha01/LeetCode/tree/master/0268-missing-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/omadityajha01/LeetCode/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/omadityajha01/LeetCode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
