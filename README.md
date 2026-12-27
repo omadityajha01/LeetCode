@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/omadityajha01/LeetCode/tree/master/0202-happy-number) |
 | [0647-palindromic-substrings](https://github.com/omadityajha01/LeetCode/tree/master/0647-palindromic-substrings) |
 ## Backtracking
 |  |
@@ -98,11 +99,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/omadityajha01/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0202-happy-number](https://github.com/omadityajha01/LeetCode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/omadityajha01/LeetCode/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/omadityajha01/LeetCode/tree/master/0043-multiply-strings) |
+| [0202-happy-number](https://github.com/omadityajha01/LeetCode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/omadityajha01/LeetCode/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/omadityajha01/LeetCode/tree/master/0371-sum-of-two-integers) |
 ## Binary Search
@@ -144,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/omadityajha01/LeetCode/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/omadityajha01/LeetCode/tree/master/0054-spiral-matrix) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/omadityajha01/LeetCode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
