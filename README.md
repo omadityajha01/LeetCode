@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/omadityajha01/LeetCode/tree/master/0020-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/omadityajha01/LeetCode/tree/master/0043-multiply-strings) |
 | [0072-edit-distance](https://github.com/omadityajha01/LeetCode/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/omadityajha01/LeetCode/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/omadityajha01/LeetCode/tree/master/0097-interleaving-string) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/omadityajha01/LeetCode/tree/master/0043-multiply-strings) |
 | [0268-missing-number](https://github.com/omadityajha01/LeetCode/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/omadityajha01/LeetCode/tree/master/0371-sum-of-two-integers) |
 ## Binary Search
@@ -140,5 +142,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/omadityajha01/LeetCode/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/omadityajha01/LeetCode/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
