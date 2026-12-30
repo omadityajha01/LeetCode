@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/omadityajha01/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/omadityajha01/LeetCode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/omadityajha01/LeetCode/tree/master/0518-coin-change-ii) |
+| [1851-minimum-interval-to-include-each-query](https://github.com/omadityajha01/LeetCode/tree/master/1851-minimum-interval-to-include-each-query) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -115,11 +116,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/omadityajha01/LeetCode/tree/master/0268-missing-number) |
+| [1851-minimum-interval-to-include-each-query](https://github.com/omadityajha01/LeetCode/tree/master/1851-minimum-interval-to-include-each-query) |
 ## Sorting
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/omadityajha01/LeetCode/tree/master/0268-missing-number) |
 | [0435-non-overlapping-intervals](https://github.com/omadityajha01/LeetCode/tree/master/0435-non-overlapping-intervals) |
+| [1851-minimum-interval-to-include-each-query](https://github.com/omadityajha01/LeetCode/tree/master/1851-minimum-interval-to-include-each-query) |
 ## Stack
 |  |
 | ------- |
@@ -159,4 +162,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/omadityajha01/LeetCode/tree/master/0435-non-overlapping-intervals) |
+## Sweep Line
+|  |
+| ------- |
+| [1851-minimum-interval-to-include-each-query](https://github.com/omadityajha01/LeetCode/tree/master/1851-minimum-interval-to-include-each-query) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1851-minimum-interval-to-include-each-query](https://github.com/omadityajha01/LeetCode/tree/master/1851-minimum-interval-to-include-each-query) |
 <!---LeetCode Topics End-->
